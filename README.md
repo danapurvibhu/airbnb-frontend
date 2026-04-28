@@ -1,4 +1,4 @@
-# Airbnb Frontend Clone
+# StaySmart(Airbnb Frontend Clone)
 
 Frontend part of Airbnb replica project.
 
