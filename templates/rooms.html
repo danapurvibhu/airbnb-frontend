@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="../static/style.css">
+    <title>Explore Rooms</title>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <h2 class="logo">StaySmart</h2>
+
+    <div class="search-bar">
+        <select id="location" class="search-item">
+            <option>Where</option>
+            <option>Mysore</option>
+            <option>Bengaluru</option>
+            <option>Coorg</option>
+        </select>
+
+        <input type="date" id="date" class="search-item">
+
+        <select id="guests" class="search-item">
+            <option>Guests</option>
+            <option>1 Guest</option>
+            <option>2 Guests</option>
+            <option>3 Guests</option>
+        </select>
+
+        <button onclick="searchAlert()">🔍</button>
+    </div>
+
+    <div class="profile">
+        <a href="host.html" class="host">Become a Host</a>
+        <span>⚙️</span>
+        <span>☰</span>
+    </div>
+</div>
+
+<p id="searchMsg" style="display:none; margin-left:20px;">Showing results...</p>
+<p id="filterInfo" style="margin-left:20px;"></p>
+
+<!-- ================= MYSORE ================= -->
+
+<h2>Popular in Mysore</h2>
+
+<div class="scroll-wrapper">
+
+<button class="scroll-btn left" onclick="scrollLeftFunc('mysoreScroll')">⬅</button>
+
+<div class="scroll-container" id="mysoreScroll">
+
+<!-- COPY BELOW CARD 12 TIMES -->
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?1">
+    <h3>Mysore Stay 1</h3>
+    <p>₹1,000 / night</p>
+    <p>⭐ 4.5 (120 reviews)</p>
+
+    <div class="btn-group">
+        <a href="transaction.html">
+            <button class="book-btn">Book Now</button>
+        </a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?2">
+    <h3>Mysore Stay 2</h3>
+    <p>₹1,100 / night</p>
+    <p>⭐ 4.4 (90 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?3">
+    <h3>Mysore Stay 3</h3>
+    <p>₹1,200 / night</p>
+    <p>⭐ 4.6 (150 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?4">
+    <h3>Mysore Stay 4</h3>
+    <p>₹1,300 / night</p>
+    <p>⭐ 4.7 (180 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?5">
+    <h3>Mysore Stay 5</h3>
+    <p>₹1,400 / night</p>
+    <p>⭐ 4.5 (140 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?6">
+    <h3>Mysore Stay 6</h3>
+    <p>₹1,500 / night</p>
+    <p>⭐ 4.8 (200 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?7">
+    <h3>Mysore Stay 7</h3>
+    <p>₹1,600 / night</p>
+    <p>⭐ 4.6 (170 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?8">
+    <h3>Mysore Stay 8</h3>
+    <p>₹1,700 / night</p>
+    <p>⭐ 4.7 (160 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?9">
+    <h3>Mysore Stay 9</h3>
+    <p>₹1,800 / night</p>
+    <p>⭐ 4.5 (130 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?10">
+    <h3>Mysore Stay 10</h3>
+    <p>₹1,900 / night</p>
+    <p>⭐ 4.8 (220 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?11">
+    <h3>Mysore Stay 11</h3>
+    <p>₹2,000 / night</p>
+    <p>⭐ 4.7 (210 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?12">
+    <h3>Mysore Stay 12</h3>
+    <p>₹2,100 / night</p>
+    <p>⭐ 4.9 (250 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+</div>
+
+<button class="scroll-btn right" onclick="scrollRightFunc('mysoreScroll')">➡</button>
+
+</div>
+
+<!-- ================= BENGALURU ================= -->
+
+<h2>Popular in Mysore</h2>
+
+<div class="scroll-wrapper">
+
+<button class="scroll-btn left" onclick="scrollLeftFunc('bloreScroll')">⬅</button>
+
+<div class="scroll-container" id="bloreScroll">
+
+<!-- COPY BELOW CARD 12 TIMES -->
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?1">
+    <h3>Bengaluru Stay 1</h3>
+    <p>₹1,000 / night</p>
+    <p>⭐ 4.5 (120 reviews)</p>
+
+    <div class="btn-group">
+        <a href="transaction.html">
+            <button class="book-btn">Book Now</button>
+        </a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?2">
+    <h3>Bengaluru Stay 2</h3>
+    <p>₹1,100 / night</p>
+    <p>⭐ 4.4 (90 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?3">
+    <h3>Bengaluru Stay 3</h3>
+    <p>₹1,200 / night</p>
+    <p>⭐ 4.6 (150 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?4">
+    <h3>Bengaluru Stay 4</h3>
+    <p>₹1,300 / night</p>
+    <p>⭐ 4.7 (180 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?5">
+    <h3>Bengaluru Stay 5</h3>
+    <p>₹1,400 / night</p>
+    <p>⭐ 4.5 (140 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?6">
+    <h3>Bengaluru Stay 6</h3>
+    <p>₹1,500 / night</p>
+    <p>⭐ 4.8 (200 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?7">
+    <h3>Bengaluru Stay 7</h3>
+    <p>₹1,600 / night</p>
+    <p>⭐ 4.6 (170 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?8">
+    <h3>Bengaluru Stay 8</h3>
+    <p>₹1,700 / night</p>
+    <p>⭐ 4.7 (160 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?9">
+    <h3>Bengaluru Stay 9</h3>
+    <p>₹1,800 / night</p>
+    <p>⭐ 4.5 (130 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?10">
+    <h3>Bengaluru Stay 10</h3>
+    <p>₹1,900 / night</p>
+    <p>⭐ 4.8 (220 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?11">
+    <h3>Bengaluru Stay 11</h3>
+    <p>₹2,000 / night</p>
+    <p>⭐ 4.7 (210 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+<div class="room-card">
+    <img src="https://picsum.photos/300/200?12">
+    <h3>Bengaluru Stay 12</h3>
+    <p>₹2,100 / night</p>
+    <p>⭐ 4.9 (250 reviews)</p>
+    <div class="btn-group">
+        <a href="transaction.html"><button class="book-btn">Book Now</button></a>
+        <button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+    </div>
+</div>
+
+</div>
+
+<button class="scroll-btn right" onclick="scrollRightFunc('bloreScroll')">➡</button>
+
+</div>
+<!-- ================= COORG ================= -->
+ <h2>Popular in Coorg</h2>
+
+<div class="scroll-wrapper">
+
+<button class="scroll-btn left" onclick="scrollLeftFunc('coorgScroll')">⬅</button>
+
+<div class="scroll-container" id="coorgScroll">
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?101">
+<h3>Coorg Stay 1</h3>
+<p>₹1,800 / night</p>
+<p>⭐ 4.6 (140 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?102">
+<h3>Coorg Stay 2</h3>
+<p>₹1,900 / night</p>
+<p>⭐ 4.7 (160 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?103">
+<h3>Coorg Stay 3</h3>
+<p>₹2,000 / night</p>
+<p>⭐ 4.8 (200 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?104">
+<h3>Coorg Stay 4</h3>
+<p>₹2,100 / night</p>
+<p>⭐ 4.7 (150 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?105">
+<h3>Coorg Stay 5</h3>
+<p>₹2,200 / night</p>
+<p>⭐ 4.9 (240 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?106">
+<h3>Coorg Stay 6</h3>
+<p>₹2,300 / night</p>
+<p>⭐ 4.8 (210 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?107">
+<h3>Coorg Stay 7</h3>
+<p>₹2,400 / night</p>
+<p>⭐ 4.6 (180 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?108">
+<h3>Coorg Stay 8</h3>
+<p>₹2,500 / night</p>
+<p>⭐ 4.7 (190 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?109">
+<h3>Coorg Stay 9</h3>
+<p>₹2,600 / night</p>
+<p>⭐ 4.8 (220 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?110">
+<h3>Coorg Stay 10</h3>
+<p>₹2,700 / night</p>
+<p>⭐ 4.9 (260 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?111">
+<h3>Coorg Stay 11</h3>
+<p>₹2,800 / night</p>
+<p>⭐ 4.7 (210 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?112">
+<h3>Coorg Stay 12</h3>
+<p>₹2,900 / night</p>
+<p>⭐ 4.9 (300 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+</div>
+
+<button class="scroll-btn right" onclick="scrollRightFunc('coorgScroll')">➡</button>
+
+</div>
+
+<!-- ================= OOTY ================= -->
+
+<h2>Popular in Ooty</h2>
+
+<div class="scroll-wrapper">
+
+<button class="scroll-btn left" onclick="scrollLeftFunc('ootyScroll')">⬅</button>
+
+<div class="scroll-container" id="ootyScroll">
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?201">
+<h3>Ooty Stay 1</h3>
+<p>₹2,000 / night</p>
+<p>⭐ 4.6 (150 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?202">
+<h3>Ooty Stay 2</h3>
+<p>₹2,100 / night</p>
+<p>⭐ 4.7 (180 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?203">
+<h3>Ooty Stay 3</h3>
+<p>₹2,200 / night</p>
+<p>⭐ 4.8 (200 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?204">
+<h3>Ooty Stay 4</h3>
+<p>₹2,300 / night</p>
+<p>⭐ 4.7 (170 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?205">
+<h3>Ooty Stay 5</h3>
+<p>₹2,400 / night</p>
+<p>⭐ 4.9 (250 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?206">
+<h3>Ooty Stay 6</h3>
+<p>₹2,500 / night</p>
+<p>⭐ 4.8 (220 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?207">
+<h3>Ooty Stay 7</h3>
+<p>₹2,600 / night</p>
+<p>⭐ 4.6 (190 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?208">
+<h3>Ooty Stay 8</h3>
+<p>₹2,700 / night</p>
+<p>⭐ 4.7 (200 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?209">
+<h3>Ooty Stay 9</h3>
+<p>₹2,800 / night</p>
+<p>⭐ 4.8 (230 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?210">
+<h3>Ooty Stay 10</h3>
+<p>₹2,900 / night</p>
+<p>⭐ 4.9 (280 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?211">
+<h3>Ooty Stay 11</h3>
+<p>₹3,000 / night</p>
+<p>⭐ 4.7 (210 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+<div class="room-card">
+<img src="https://picsum.photos/300/200?212">
+<h3>Ooty Stay 12</h3>
+<p>₹3,100 / night</p>
+<p>⭐ 4.9 (300 reviews)</p>
+<div class="btn-group">
+<a href="transaction.html"><button class="book-btn">Book Now</button></a>
+<button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button>
+</div>
+</div>
+
+</div>
+
+<button class="scroll-btn right" onclick="scrollRightFunc('ootyScroll')">➡</button>
+
+</div>
+<!-- ================= MANGALORE ================= -->
+ <h2>Popular in Mangalore</h2>
+
+<div class="scroll-wrapper">
+
+<button class="scroll-btn left" onclick="scrollLeftFunc('mloreScroll')">⬅</button>
+
+<div class="scroll-container" id="mloreScroll">
+
+<div class="room-card"><img src="https://picsum.photos/300/200?301"><h3>Mangalore Stay 1</h3><p>₹1,200 / night</p><p>⭐ 4.5 (120 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?302"><h3>Mangalore Stay 2</h3><p>₹1,300 / night</p><p>⭐ 4.6 (140 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?303"><h3>Mangalore Stay 3</h3><p>₹1,400 / night</p><p>⭐ 4.7 (160 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?304"><h3>Mangalore Stay 4</h3><p>₹1,500 / night</p><p>⭐ 4.8 (180 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?305"><h3>Mangalore Stay 5</h3><p>₹1,600 / night</p><p>⭐ 4.6 (150 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?306"><h3>Mangalore Stay 6</h3><p>₹1,700 / night</p><p>⭐ 4.7 (170 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?307"><h3>Mangalore Stay 7</h3><p>₹1,800 / night</p><p>⭐ 4.8 (200 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?308"><h3>Mangalore Stay 8</h3><p>₹1,900 / night</p><p>⭐ 4.9 (230 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?309"><h3>Mangalore Stay 9</h3><p>₹2,000 / night</p><p>⭐ 4.7 (190 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?310"><h3>Mangalore Stay 10</h3><p>₹2,100 / night</p><p>⭐ 4.8 (210 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?311"><h3>Mangalore Stay 11</h3><p>₹2,200 / night</p><p>⭐ 4.9 (250 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?312"><h3>Mangalore Stay 12</h3><p>₹2,300 / night</p><p>⭐ 4.8 (220 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+</div>
+
+<button class="scroll-btn right" onclick="scrollRightFunc('mloreScroll')">➡</button>
+
+</div>
+
+<!-- ================= UDUPI ================= -->
+ <h2>Popular in Udupi</h2>
+
+<div class="scroll-wrapper">
+
+<button class="scroll-btn left" onclick="scrollLeftFunc('udupiScroll')">⬅</button>
+
+<div class="scroll-container" id="udupiScroll">
+
+<div class="room-card"><img src="https://picsum.photos/300/200?401"><h3>Udupi Stay 1</h3><p>₹1,100 / night</p><p>⭐ 4.5 (110 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?402"><h3>Udupi Stay 2</h3><p>₹1,200 / night</p><p>⭐ 4.6 (130 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?403"><h3>Udupi Stay 3</h3><p>₹1,300 / night</p><p>⭐ 4.7 (150 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?404"><h3>Udupi Stay 4</h3><p>₹1,400 / night</p><p>⭐ 4.6 (140 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?405"><h3>Udupi Stay 5</h3><p>₹1,500 / night</p><p>⭐ 4.8 (170 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?406"><h3>Udupi Stay 6</h3><p>₹1,600 / night</p><p>⭐ 4.7 (160 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?407"><h3>Udupi Stay 7</h3><p>₹1,700 / night</p><p>⭐ 4.9 (200 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?408"><h3>Udupi Stay 8</h3><p>₹1,800 / night</p><p>⭐ 4.8 (180 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?409"><h3>Udupi Stay 9</h3><p>₹1,900 / night</p><p>⭐ 4.7 (160 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?410"><h3>Udupi Stay 10</h3><p>₹2,000 / night</p><p>⭐ 4.9 (210 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?411"><h3>Udupi Stay 11</h3><p>₹2,100 / night</p><p>⭐ 4.8 (190 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+<div class="room-card"><img src="https://picsum.photos/300/200?412"><h3>Udupi Stay 12</h3><p>₹2,200 / night</p><p>⭐ 4.9 (240 reviews)</p><div class="btn-group"><a href="transaction.html"><button class="book-btn">Book Now</button></a><button class="negotiate-btn" onclick="openNegotiation()">Negotiate</button></div></div>
+
+</div>
+
+<button class="scroll-btn right" onclick="scrollRightFunc('udupiScroll')">➡</button>
+
+</div>
+<!-- ================= NEGOTIATION POPUP ================= -->
+
+<div id="negotiationBox" style="display:none; position:fixed; top:30%; left:40%; background:white; padding:20px; box-shadow:0px 0px 10px gray;">
+    <p>Propose your price:</p>
+    <input type="number" placeholder="Enter amount"><br><br>
+    <button onclick="alert('Request Sent')">Send</button>
+    <button onclick="closeNegotiation()">Close</button>
+</div>
+
+<!-- ================= JS ================= -->
+
+<script>
+function searchAlert() {
+    document.getElementById("searchMsg").style.display = "block";
+
+    let location = document.getElementById("location").value;
+    let date = document.getElementById("date").value;
+    let guests = document.getElementById("guests").value;
+
+    document.getElementById("filterInfo").innerText =
+        "Location: " + location + " | Date: " + date + " | Guests: " + guests;
+}
+
+function openNegotiation() {
+    document.getElementById("negotiationBox").style.display = "block";
+}
+
+function closeNegotiation() {
+    document.getElementById("negotiationBox").style.display = "none";
+}
+
+function scrollLeftFunc(id) {
+    document.getElementById(id).scrollBy({ left: -300, behavior: 'smooth' });
+}
+
+function scrollRightFunc(id) {
+    document.getElementById(id).scrollBy({ left: 300, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
